@@ -9,3 +9,5 @@
 - watchit.png: "Watchit Logo.png" (author: Watch iT / واتش ات, source watchit.com), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Watchit_Logo.png, cropped onto a white card.
 - news.png: "Al Jazeera English Newsroom.jpg" by Wittylama, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Al_Jazeera_English_Newsroom.jpg (cropped).
 - wm-gobox.png: plain "GO BOX CINEMA" wordmark drawn for the app, NOT an official logo (no free official logo found).
+- netflix.png: "Netflix 2015 logo.svg" (public domain per Commons). marvel.png: "Marvel Logo.svg" (public domain per Commons). dc.png: "DC Comics logo.svg" (public domain per Commons). marvel-dc.png: the two combined. wwe.png: "WWE (2014) logo.svg" (public domain per Commons). tom-jerry.png: "Tom and Jerry logo.svg" (public domain per Commons). theatre.png: "Comedy and tragedy masks.svg" (copyrighted free use, by Scott Freiheit / Beao). Brand logos remain trademarks of their owners and are used only as labels.
+- ramadan.png: "Ramadan lantern.jpg" by Pshahma, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ramadan_lantern.jpg (cropped).

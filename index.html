@@ -1,1 +1,32 @@
-<!doctype html><meta charset="utf-8"><title>NourTube2 Web</title><p>NourTube2 Web preview - building tonight.</p>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NourTube2 Web</title>
+<meta name="description" content="NourTube2 Web preview - Live TV, Movies and Series in the browser (sample data).">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e8313f'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='900'>N</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="logo">N</div>
+  <div>
+    <span class="brand">NourTube</span>
+    <div class="clock" id="clock"></div>
+  </div>
+  <div class="spacer"></div>
+  <button class="btn" id="themeBtn" title="Theme">☾ / ☀</button>
+  <button class="btn" id="langBtn" title="Language">English</button>
+</header>
+<main id="main"></main>
+<footer>
+  <button class="tab" id="tabHome" data-route="#/"></button>
+  <button class="tab" id="tabLive" data-route="#/live"></button>
+  <button class="tab" id="tabMovies" data-route="#/movies"></button>
+  <button class="tab" id="tabSeries" data-route="#/series"></button>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
-  "min_version_code": 1042,
+  "min_version_code": 1043,
   "kill": false,
   "message": "Update available: a new NourTube2 build is ready. Tap Update to install it over the current app.",
-  "download_url": "https://github.com/Eslamfoka/NourTube2-apk/releases/download/build-1042/NourTubeV1-Personal-arm64-v8a.apk"
+  "download_url": "https://github.com/Eslamfoka/NourTube2-apk/releases/download/build-1043/NourTubeV1-Personal-arm64-v8a.apk"
 }

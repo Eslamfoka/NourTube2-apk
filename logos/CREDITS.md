@@ -8,3 +8,4 @@
 - Other tiles (status, sports, kids, wordmarks) are drawn for this app. Brand logos remain trademarks of their owners and are used only as labels.
 - watchit.png: "Watchit Logo.png" (author: Watch iT / واتش ات, source watchit.com), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Watchit_Logo.png, cropped onto a white card.
 - news.png: "Al Jazeera English Newsroom.jpg" by Wittylama, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Al_Jazeera_English_Newsroom.jpg (cropped).
+- wm-gobox.png: plain "GO BOX CINEMA" wordmark drawn for the app, NOT an official logo (no free official logo found).

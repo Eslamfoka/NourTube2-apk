@@ -7,3 +7,4 @@
 - stc.png: "STC-01.svg" (public domain per Commons). discovery.png: "Discovery Channel - Logo 2019.svg" (public domain per Commons). shahid.png: "Mbc Shahid logo.svg" (public domain per Commons). nova-*.png: "Nova (logo).svg" plus drawn badges.
 - Other tiles (status, sports, kids, wordmarks) are drawn for this app. Brand logos remain trademarks of their owners and are used only as labels.
 - watchit.png: "Watchit Logo.png" (author: Watch iT / واتش ات, source watchit.com), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Watchit_Logo.png, cropped onto a white card.
+- news.png: "Al Jazeera English Newsroom.jpg" by Wittylama, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Al_Jazeera_English_Newsroom.jpg (cropped).

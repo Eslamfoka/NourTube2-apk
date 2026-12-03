@@ -1,4 +1,8 @@
-# Image credits
-- arabic-palestine.png: centre photo "Al-Aqsa - JERUSALEM DOME OF THE ROCK (cropped).jpg" by Avraham Graicer, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/wiki/File:Al-Aqsa_-_JERUSALEM_DOME_OF_THE_ROCK_(cropped).jpg . Cropped and resized; ringed by flag images from flagcdn.com.
-- nova-edu.png: Nova logo from https://commons.wikimedia.org/wiki/File:Nova_(logo).svg with a drawn badge.
-- status.png, sports-ball.png, world-sports.png, thmanayh.png, sport-mix-it-de.png: drawn for this app; flags from flagcdn.com.
+# Image credits (Wikimedia Commons unless noted)
+- arabic-palestine.png: centre photo "Al-Aqsa - JERUSALEM DOME OF THE ROCK (cropped).jpg" by Avraham Graicer, CC BY-SA 4.0. Flags from flagcdn.com.
+- islamic.png: "Great Mosque of Mecca.jpg" by saudipics, CC BY-SA 4.0 (cropped).
+- christian.png: "Saint Mark's Coptic Orthodox Cathedral, Azbakeya 01.jpg" by Marsupium, CC BY-SA 4.0 (cropped).
+- fifa-2026.png: "Lionel-Messi-Argentina-2022-FIFA-World-Cup sharpness.jpg" (CC BY 4.0) and "Diego Maradona holding the FIFA World Cup trophy after beating West Germany in the final.jpg" (public domain), cropped, with drawn text.
+- thmanayh.png: "Saudi Pro League Logo.svg" (public domain per Commons) with a Saudi flag.
+- stc.png: "STC-01.svg" (public domain per Commons). discovery.png: "Discovery Channel - Logo 2019.svg" (public domain per Commons). shahid.png: "Mbc Shahid logo.svg" (public domain per Commons). nova-*.png: "Nova (logo).svg" plus drawn badges.
+- Other tiles (status, sports, kids, wordmarks) are drawn for this app. Brand logos remain trademarks of their owners and are used only as labels.
